@@ -1,0 +1,26 @@
+server:
+  port: 8080
+  servlet:
+    context-path: /
+
+spring:
+  application:
+    name: acme-pedidos-api
+  
+  jackson:
+    default-property-inclusion: non_null
+    serialization:
+      write-dates-as-timestamps: false
+
+# Configuración del endpoint externo
+acme:
+  external:
+    endpoint: https://run.mocky.io/v3/19217075-6d4e-4818-98bc-416d1feb7b84
+
+# Configuración de logging
+logging:
+  level:
+    com.acme.pedidos: DEBUG
+    org.springframework.web: INFO
+  pattern:
+    console: "%d{yyyy-MM-dd HH:mm:ss} - %msg%n"
